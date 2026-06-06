@@ -1,0 +1,15 @@
+{
+  "name": "nodejs-k8",
+  "version": "1.0.0",
+  "description": "Simple Node.js REST API for Kubernetes deployment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
